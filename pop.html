@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p>I will write absolutely nothing in this text label. (Even though this sentence is something)</p>
+        <p id="myjoin"></p>
+        <p id="myfirstpop"></p>
+        <p id="mysecondpop"></p>
+        <script>
+            var fruits = ["Banana", "Grapes", "Jackfruit", "Pomegranate"]
+            document.getElementById("myjoin").innerHTML = fruits.join(" * ");
+            document.getElementById("myfirstpop").innerHTML = fruits;
+            fruits.pop();
+            document.getElementById("mysecondpop").innerHTML = fruits;
+
+        </script>
+    </body>
+</html>
